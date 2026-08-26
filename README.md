@@ -25,6 +25,10 @@ Axis is the shared home for a growing set of expressive, device-aware apps. Each
       <img src="https://raw.githubusercontent.com/XDanfr/Motif/main/motif.png" width="96" height="96" alt="Motif icon — motif.png" /><br>
       <strong>Motif</strong>
     </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/XDanfr/Prism/3a0293bbaf74498d4dc76ea08d8d974ef14a59d0/app/src/main/assets/prism.svg" width="96" height="96" alt="Prism icon — Prism.svg">
+      <strong>Prism</strong>
+    </td>
   </tr>
 </table>
 
@@ -53,6 +57,11 @@ Some features:
 
 <details>
 <summary><strong>Motif: expressive, device-aware wallpapers</strong></summary>
+</details>
+
+<details>
+<summary><strong>Prism: Web app manager and creator</strong></summary>
+</details>
 
 <br>
 
