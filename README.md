@@ -6,16 +6,19 @@
   <i>An ecosystem of Material 3 apps, tools, and themes made with an expressive style by XDan.</i>
 </p>
 
-<p align="center">
-  <a href="https://xdan.cc"><strong>Website</strong></a> •
-  <a href="https://discord.gg/fuxMAVBccK"><strong>Discord</strong></a> •
-  <a href="https://instagram.com/axis.eco"><strong>Instagram</strong></a> •
-  <a href="https://github.com/sponsors/XDanfr"><strong>Sponsor</strong></a>
-</p>
+<div align="center">
+
+[![Sponsor Axis](https://emblem.xdan.cc/s/github/sponsors/XDanfr?palette=lime&logo=github&label=Sponsor&font=outfit&theme=light&color=%233F3868&textColor=%23FFFFFF&labelColor=%23D2FB7A&labelTextColor=%231A1828)](https://github.com/sponsors/XDanfr)
+[![Axis Discord](https://emblem.xdan.cc/s/discord/1525645205720662117?palette=lime&logo=discord&label=Discord&font=outfit&theme=dark&color=%23D2FB7A&textColor=%231A1828&labelColor=%232C2847&labelTextColor=%23E4FFAA)](https://discord.gg/fuxMAVBccK)
+<br>
+<a href="https://xdan.cc"><img src="docs/readme/badges/website.svg" alt="XDan website" /></a>
+<a href="https://instagram.com/axis.eco"><img src="docs/readme/badges/instagram.svg" alt="Instagram: axis.eco" /></a>
+
+</div>
 
 Axis is the shared home for a growing set of expressive, device-aware projects. Each one has its own purpose, but they share the same principles: thoughtful interaction, Material 3 Expressive visual language, and software that feels personal rather than generic.
 
-## Ecosystem
+## <img src="docs/readme/icons/h-features.svg" width="36" height="36" align="absmiddle" alt="" /> Ecosystem
 
 <table align="center">
   <tr>
@@ -82,7 +85,7 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
 
 ---
 
-## Apps
+## <img src="docs/readme/icons/h-screens.svg" width="36" height="36" align="absmiddle" alt="" /> Apps
 
 <details open>
 <summary><strong>Aperture</strong> — Material 3 Expressive media player for Android TV</summary>
@@ -97,11 +100,15 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
 
 Aperture is a Material 3 media player designed around the living-room screen. It brings local movies and TV shows together in a focused, remote-friendly interface.
 
-- TV-optimised navigation and large-screen layouts
-- Media3-powered playback
-- Local library scanning for movies and TV shows
-- TMDb matching and artwork/metadata detection
-- Custom themes and an expressive Material 3 interface
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> TV-optimised navigation and large-screen layouts
+
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Media3-powered playback
+
+<img src="docs/readme/icons/b-search.svg" width="22" height="22" align="absmiddle" alt="" /> Local library scanning for movies and TV shows
+
+<img src="docs/readme/icons/b-onboard.svg" width="22" height="22" align="absmiddle" alt="" /> TMDb matching and artwork/metadata detection
+
+<img src="docs/readme/icons/b-themes.svg" width="22" height="22" align="absmiddle" alt="" /> Custom themes and an expressive Material 3 interface
 
 <p align="center">
   <a href="https://github.com/XDanfr/Aperture/releases/latest"><strong>Download latest release</strong></a> ·
@@ -124,9 +131,11 @@ Aperture is a Material 3 media player designed around the living-room screen. It
 
 A flexible Material 3 Expressive timetable for school, college, work, and everyday life — on Android, or in any browser on iOS and PC via [Tempo Web](https://tempo.xdan.cc).
 
-- Built for daily schedules, classes, shifts, and shared routines
-- Expressive Material 3 interface with colour palettes and themes
-- Cross-platform access via Android APK and Tempo Web
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Built for daily schedules, classes, shifts, and shared routines
+
+<img src="docs/readme/icons/b-palette.svg" width="22" height="22" align="absmiddle" alt="" /> Expressive Material 3 interface with colour palettes and themes
+
+<img src="docs/readme/icons/b-companion.svg" width="22" height="22" align="absmiddle" alt="" /> Cross-platform access via Android APK and Tempo Web
 
 <p align="center">
   <a href="https://github.com/XDanfr/Tempo/releases/latest"><strong>Download APK</strong></a> ·
@@ -150,9 +159,11 @@ A flexible Material 3 Expressive timetable for school, college, work, and everyd
 
 Every game in one library. A game library and emulation frontend for **Windows, macOS, and Linux**, designed with Material 3 Expressive and built with Compose Multiplatform.
 
-- Brings PC launchers and emulated systems together in one place
-- Three ways to browse: **Library view**, controller-first **Big Screen**, and a PS3-inspired **XMB**
-- Built with Kotlin &amp; Compose Multiplatform
+<img src="docs/readme/icons/b-companion.svg" width="22" height="22" align="absmiddle" alt="" /> Brings PC launchers and emulated systems together in one place
+
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Three ways to browse: **Library view**, controller-first **Big Screen**, and a PS3-inspired **XMB**
+
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Built with Kotlin &amp; Compose Multiplatform
 
 <p align="center">
   <a href="https://github.com/XDanfr/Material-Frontend"><strong>View on GitHub</strong></a>
@@ -175,9 +186,11 @@ Every game in one library. A game library and emulation frontend for **Windows, 
 
 A web app manager and creator designed to turn non-PWA websites and web tools into standalone Android apps.
 
-- On-device APK compilation without external servers or PC tools
-- Low-level binary XML (`AndroidManifest.xml`) and `resources.arsc` patching
-- Material 3 Expressive interface built with Kotlin
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> On-device APK compilation without external servers or PC tools
+
+<img src="docs/readme/icons/b-privacy.svg" width="22" height="22" align="absmiddle" alt="" /> Low-level binary XML (`AndroidManifest.xml`) and `resources.arsc` patching
+
+<img src="docs/readme/icons/b-themes.svg" width="22" height="22" align="absmiddle" alt="" /> Material 3 Expressive interface built with Kotlin
 
 <p align="center">
   <a href="https://github.com/XDanfr/Prism"><strong>View on GitHub</strong></a>
@@ -200,9 +213,11 @@ A web app manager and creator designed to turn non-PWA websites and web tools in
 
 An Android app for creating expressive, device-aware Material 3 wallpapers. It treats each wallpaper as a composition of shapes, colours, images, layers, and movement directly on canvas.
 
-- Generate compositions from curated Material-inspired rules
-- Custom canvas sizes, including folded and unfolded foldable layouts
-- Direct on-canvas manipulation with reusable presets
+<img src="docs/readme/icons/b-palette.svg" width="22" height="22" align="absmiddle" alt="" /> Generate compositions from curated Material-inspired rules
+
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Custom canvas sizes, including folded and unfolded foldable layouts
+
+<img src="docs/readme/icons/b-onboard.svg" width="22" height="22" align="absmiddle" alt="" /> Direct on-canvas manipulation with reusable presets
 
 <p align="center">
   <a href="https://github.com/XDanfr/Motif"><strong>View on GitHub</strong></a>
@@ -212,7 +227,7 @@ An Android app for creating expressive, device-aware Material 3 wallpapers. It t
 
 ---
 
-## Web &amp; Browser
+## <img src="docs/readme/icons/h-start.svg" width="36" height="36" align="absmiddle" alt="" /> Web &amp; Browser
 
 <details>
 <summary><strong>Fontify</strong> — Any font, anywhere in Chrome &amp; Firefox</summary>
@@ -227,9 +242,11 @@ An Android app for creating expressive, device-aware Material 3 wallpapers. It t
 
 A Chrome and Firefox extension with Material 3 Expressive controls for customising typography across the web.
 
-- Bundled searchable catalogue of **1,950 Google Fonts families** (no API key needed)
-- Upload local TTF/OTF fonts, including variable fonts
-- Separate controls for serif, sans-serif, regular, bold, italic, and monospace text
+<img src="docs/readme/icons/b-search.svg" width="22" height="22" align="absmiddle" alt="" /> Bundled searchable catalogue of **1,950 Google Fonts families** (no API key needed)
+
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Upload local TTF/OTF fonts, including variable fonts
+
+<img src="docs/readme/icons/b-palette.svg" width="22" height="22" align="absmiddle" alt="" /> Separate controls for serif, sans-serif, regular, bold, italic, and monospace text
 
 <p align="center">
   <a href="https://xdan.cc/fontify"><strong>Website</strong></a> ·
@@ -251,10 +268,13 @@ A Chrome and Firefox extension with Material 3 Expressive controls for customisi
 
 A clean, customisable Material 3 Expressive new tab page built with M3E web components and `@material/material-color-utilities`.
 
-- Digital or analogue clock inside a morphing shape, with greeting and date
-- Search with Google, DuckDuckGo, Bing, or Brave, plus optional suggestions and voice input
-- Reorderable shortcuts, wallpaper support, and local settings export/import
-- Companion Chrome &amp; Firefox extension ([`nt.xdan.cc-extension`](https://github.com/XDanfr/nt.xdan.cc-extension))
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Digital or analogue clock inside a morphing shape, with greeting and date
+
+<img src="docs/readme/icons/b-search.svg" width="22" height="22" align="absmiddle" alt="" /> Search with Google, DuckDuckGo, Bing, or Brave, plus optional suggestions and voice input
+
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Reorderable shortcuts, wallpaper support, and local settings export/import
+
+<img src="docs/readme/icons/b-companion.svg" width="22" height="22" align="absmiddle" alt="" /> Companion Chrome &amp; Firefox extension ([`nt.xdan.cc-extension`](https://github.com/XDanfr/nt.xdan.cc-extension))
 
 <p align="center">
   <a href="https://nt.xdan.cc"><strong>Open nt.xdan.cc</strong></a> ·
@@ -266,7 +286,7 @@ A clean, customisable Material 3 Expressive new tab page built with M3E web comp
 
 ---
 
-## Systems
+## <img src="docs/readme/icons/h-tech.svg" width="36" height="36" align="absmiddle" alt="" /> Systems
 
 <details>
 <summary><strong>M3E Cursors</strong> — Material 3 Expressive cursor themes for desktop</summary>
@@ -281,9 +301,11 @@ A clean, customisable Material 3 Expressive new tab page built with M3E web comp
 
 Material 3 Expressive cursor themes in ten tonal palettes for **macOS** (via MaCursor), **Windows**, and **Linux** (KDE Plasma, GNOME, and Xcursor desktops).
 
-- Built with official Material Shape library geometry and honest silhouettes
-- Crisp white rim and dark hairline for visibility on light, dark, and busy backgrounds
-- Official M3E contained loading indicator for busy states
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Built with official Material Shape library geometry and honest silhouettes
+
+<img src="docs/readme/icons/b-themes.svg" width="22" height="22" align="absmiddle" alt="" /> Crisp white rim and dark hairline for visibility on light, dark, and busy backgrounds
+
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Official M3E contained loading indicator for busy states
 
 <p align="center">
   <a href="https://github.com/XDanfr/M3E-Cursors"><strong>View on GitHub</strong></a>
@@ -293,13 +315,13 @@ Material 3 Expressive cursor themes in ten tonal palettes for **macOS** (via MaC
 
 ---
 
-## Design philosophy
+## <img src="docs/readme/icons/h-new.svg" width="36" height="36" align="absmiddle" alt="" /> Design philosophy
 
 Axis projects are built to be expressive without becoming noisy, practical without feeling plain, and consistent without forcing every app into the same mould. The ecosystem uses Material 3 as a foundation, then gives each product room to develop its own identity.
 
 More projects will be added as they take shape.
 
-## Sponsors
+## <img src="docs/readme/icons/h-sponsors.svg" width="36" height="36" align="absmiddle" alt="" /> Sponsors
 
 These projects wouldn't exist without sponsorships.
 
