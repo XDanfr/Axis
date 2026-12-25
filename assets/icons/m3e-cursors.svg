@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="M3E Cursors icon"><defs>
+    <clipPath id="cur-tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="cur-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#381E72"/>
+      <stop offset="1" stop-color="#1E1436"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#cur-tile)">
+    <rect width="512" height="512" fill="url(#cur-bg)"/>
+    <circle cx="380" cy="142" r="96" fill="#D0BCFF" opacity="0.16"/>
+    <rect x="64" y="340" width="144" height="144" rx="44" fill="#B59DF0" opacity="0.16" transform="rotate(15 136 412)"/>
+    <svg x="96" y="76" width="320" height="360" viewBox="1 1 20 26">
+      <g opacity="0.6"><path d="M5.5,6.023L5.5,20.75C5.5,22.94 6.6,23.44 8.25,22L10.63,19.923C10.852,19.729 11.196,19.591 11.49,19.579L15.6,19.4C18.36,19.28 18.954,17.844 17.085,15.809L7.41,5.279C6.264,4.032 5.5,4.329 5.5,6.023Z" fill="#21005D" stroke="#21005D" stroke-width="4.2"/></g><g><path d="M5.5,6.023L5.5,20.75C5.5,22.94 6.6,23.44 8.25,22L10.63,19.923C10.852,19.729 11.196,19.591 11.49,19.579L15.6,19.4C18.36,19.28 18.954,17.844 17.085,15.809L7.41,5.279C6.264,4.032 5.5,4.329 5.5,6.023Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3"/></g><g><path d="M5.5,6.023L5.5,20.75C5.5,22.94 6.6,23.44 8.25,22L10.63,19.923C10.852,19.729 11.196,19.591 11.49,19.579L15.6,19.4C18.36,19.28 18.954,17.844 17.085,15.809L7.41,5.279C6.264,4.032 5.5,4.329 5.5,6.023Z" fill="#6750A4"/></g>
+    </svg>
+  </g></svg>

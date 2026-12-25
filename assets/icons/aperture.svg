@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Aperture icon">
+  <defs>
+    <clipPath id="ap-tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <linearGradient id="ap-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A223A"/>
+      <stop offset="1" stop-color="#191522"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ap-tile)">
+    <rect width="512" height="512" fill="url(#ap-bg)"/>
+    <svg x="20" y="20" width="472" height="472" viewBox="0 0 100 100">
+      <defs>
+    <clipPath id="ap-blade-clip-0" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(0 50 50)"/></clipPath>
+    <clipPath id="ap-blade-clip-1" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(60 50 50)"/></clipPath>
+    <clipPath id="ap-blade-clip-2" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(120 50 50)"/></clipPath>
+    <clipPath id="ap-blade-clip-3" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(180 50 50)"/></clipPath>
+    <clipPath id="ap-blade-clip-4" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(240 50 50)"/></clipPath>
+    <clipPath id="ap-blade-clip-5" clipPathUnits="userSpaceOnUse"><path d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(300 50 50)"/></clipPath>
+  </defs>
+  <!-- Exact colours from app/src/main/java/me/xdan/aperture/ui/theme/Color.kt. -->
+  <!-- Equal blade colours preserve the rotational balance; no blade is assigned foreground emphasis. -->
+  <g id="ap-shutter-blades">
+    <path id="ap-blade-1" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(0 50 50)"/>
+    <path id="ap-blade-2" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(60 50 50)"/>
+    <path id="ap-blade-3" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(120 50 50)"/>
+    <path id="ap-blade-4" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(180 50 50)"/>
+    <path id="ap-blade-5" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(240 50 50)"/>
+    <path id="ap-blade-6" fill="#6750A4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(300 50 50)"/>
+  </g>
+  <!-- Shared intersections use one dark opaque fill. There is no blur, shadow or alpha mixing. -->
+  <g id="ap-solid-intersections" fill="#381E72">
+    <g clip-path="url(#ap-blade-clip-0)"><path id="ap-intersection-1" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(60 50 50)"/></g>
+    <g clip-path="url(#ap-blade-clip-1)"><path id="ap-intersection-2" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(120 50 50)"/></g>
+    <g clip-path="url(#ap-blade-clip-2)"><path id="ap-intersection-3" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(180 50 50)"/></g>
+    <g clip-path="url(#ap-blade-clip-3)"><path id="ap-intersection-4" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(240 50 50)"/></g>
+    <g clip-path="url(#ap-blade-clip-4)"><path id="ap-intersection-5" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(300 50 50)"/></g>
+    <g clip-path="url(#ap-blade-clip-5)"><path id="ap-intersection-6" d="M54.3 19.8 H83.4 Q88.7 19.8 89.2 23.2 Q89.6 25.3 86.7 27.8 L69.5 42.8 Q65 47.3 60.5 42.8 L48.3 30.6 Q43.7 26 47.1 22.1 Q49.2 19.8 54.3 19.8 Z" transform="rotate(0 50 50)"/></g>
+  </g>
+  <path id="ap-play" fill="#D0BCFF" d="M45.2 38.5 L62.1 47.7 Q66.2 50 62.1 52.3 L45.2 61.5 Q42 63.2 41.2 59.8 Q41 59.1 41 57.6 V42.4 Q41 40.9 41.2 40.2 Q42 36.8 45.2 38.5 Z"/>
+    </svg>
+  </g>
+</svg>
