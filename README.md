@@ -67,6 +67,13 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
       <sub>New Tab Page &amp; Extension</sub>
     </td>
     <td align="center" width="25%">
+      <a href="https://github.com/XDanfr/Hearth">
+        <img src="assets/icons/hearth.svg" width="80" height="80" alt="Hearth icon" /><br>
+        <strong>Hearth</strong>
+      </a><br>
+      <sub>Android TV Launcher</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Prism">
         <img src="assets/icons/prism.svg" width="80" height="80" alt="Prism icon" /><br>
         <strong>Prism</strong>
@@ -114,6 +121,34 @@ Aperture is a Material 3 media player designed around the living-room screen. It
   <a href="https://github.com/XDanfr/Aperture/releases/latest"><strong>Download latest release</strong></a> ·
   <a href="https://xdan.cc/aperture"><strong>Website</strong></a> ·
   <a href="https://github.com/XDanfr/Aperture"><strong>GitHub</strong></a>
+</p>
+
+</details>
+
+<details>
+<summary><strong>Hearth</strong> — Material 3 Expressive launcher for Android TV</summary>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/XDanfr/Hearth">
+    <img src="assets/banners/hearth.svg" width="760" alt="Hearth banner" />
+  </a>
+</p>
+
+A clean, lightweight Material 3 Expressive launcher for Android TV, Google TV, and Fire TV — designed for the remote first, with zero ads and zero button prompts.
+
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Expanding icon → 16:9 banner carousel with configurable card sizes and shelf ordering
+
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Live Continue Watching (`WatchNextPrograms`), separate Games shelf, and category grouping
+
+<img src="docs/readme/icons/b-themes.svg" width="22" height="22" align="absmiddle" alt="" /> Customisable Material 3 Expressive themes, palettes, and optional Dynamic colour
+
+<img src="docs/readme/icons/b-onboard.svg" width="22" height="22" align="absmiddle" alt="" /> Equal-weight 3×2 widgets, Google TV profile switching, and Home override that preserves Gemini
+
+<p align="center">
+  <a href="https://github.com/XDanfr/Hearth/releases/latest"><strong>Download APK</strong></a> ·
+  <a href="https://github.com/XDanfr/Hearth"><strong>GitHub</strong></a>
 </p>
 
 </details>
