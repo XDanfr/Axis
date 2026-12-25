@@ -19,72 +19,63 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Aperture">
         <img src="assets/icons/aperture.svg" width="80" height="80" alt="Aperture icon" /><br>
         <strong>Aperture</strong>
       </a><br>
       <sub>Android TV Media Player</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Tempo">
         <img src="assets/icons/tempo.svg" width="80" height="80" alt="Tempo icon" /><br>
         <strong>Tempo</strong>
       </a><br>
       <sub>Social Timetable</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Material-Frontend">
         <img src="assets/icons/material-frontend.svg" width="80" height="80" alt="Material Frontend icon" /><br>
         <strong>Material Frontend</strong>
       </a><br>
       <sub>Game &amp; Emulation Frontend</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/M3E-Cursors">
         <img src="assets/icons/m3e-cursors.svg" width="80" height="80" alt="M3E Cursors icon" /><br>
         <strong>M3E Cursors</strong>
       </a><br>
       <sub>Desktop Cursor Themes</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Fontify">
         <img src="assets/icons/fontify.svg" width="80" height="80" alt="Fontify icon" /><br>
         <strong>Fontify</strong>
       </a><br>
       <sub>Browser Font Extension</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/nt.xdan.cc">
         <img src="assets/icons/nt.svg" width="80" height="80" alt="nt.xdan.cc icon" /><br>
         <strong>nt.xdan.cc</strong>
       </a><br>
       <sub>New Tab Page &amp; Extension</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Prism">
         <img src="assets/icons/prism.svg" width="80" height="80" alt="Prism icon" /><br>
         <strong>Prism</strong>
       </a><br>
-      <sub>Web App Creator (Android)</sub>
+      <sub>WIP · No working build</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/XDanfr/Motif">
         <img src="assets/icons/motif.svg" width="80" height="80" alt="Motif icon" /><br>
         <strong>Motif</strong>
       </a><br>
-      <sub>Device-Aware Wallpapers</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/XDanfr/better-lyrics-m3e">
-        <img src="assets/icons/better-lyrics-m3e.svg" width="80" height="80" alt="Better Lyrics M3E icon" /><br>
-        <strong>Better Lyrics M3E</strong>
-      </a><br>
-      <sub>Better Lyrics CSS Theme</sub>
+      <sub>WIP · No working build</sub>
     </td>
   </tr>
 </table>
@@ -170,7 +161,7 @@ Every game in one library. A game library and emulation frontend for **Windows, 
 </details>
 
 <details>
-<summary><strong>Prism</strong> — Web app manager and creator for Android</summary>
+<summary><strong>Prism</strong> — Web app manager and creator for Android <em>(WIP — no working build)</em></summary>
 
 <br>
 
@@ -180,21 +171,22 @@ Every game in one library. A game library and emulation frontend for **Windows, 
   </a>
 </p>
 
-A web app manager and creator designed to turn non-PWA websites and web tools into standalone Android apps. *(Work in progress.)*
+> **Work in progress — no working build yet.** This app does not currently function properly or install web apps.
+
+A web app manager and creator designed to turn non-PWA websites and web tools into standalone Android apps.
 
 - On-device APK compilation without external servers or PC tools
 - Low-level binary XML (`AndroidManifest.xml`) and `resources.arsc` patching
 - Material 3 Expressive interface built with Kotlin
 
 <p align="center">
-  <a href="https://github.com/XDanfr/Prism/releases/latest"><strong>Releases</strong></a> ·
-  <a href="https://github.com/XDanfr/Prism"><strong>GitHub</strong></a>
+  <a href="https://github.com/XDanfr/Prism"><strong>View on GitHub</strong></a>
 </p>
 
 </details>
 
 <details>
-<summary><strong>Motif</strong> — Expressive, device-aware Material 3 wallpapers</summary>
+<summary><strong>Motif</strong> — Expressive, device-aware Material 3 wallpapers <em>(WIP — no working build)</em></summary>
 
 <br>
 
@@ -204,7 +196,9 @@ A web app manager and creator designed to turn non-PWA websites and web tools in
   </a>
 </p>
 
-An Android app for creating expressive, device-aware Material 3 wallpapers. It treats each wallpaper as a composition of shapes, colours, images, layers, and movement directly on canvas. *(Early development.)*
+> **Work in progress — no working build yet.** This app is in early development and does not currently have a functional release.
+
+An Android app for creating expressive, device-aware Material 3 wallpapers. It treats each wallpaper as a composition of shapes, colours, images, layers, and movement directly on canvas.
 
 - Generate compositions from curated Material-inspired rules
 - Custom canvas sizes, including folded and unfolded foldable layouts
@@ -272,7 +266,7 @@ A clean, customisable Material 3 Expressive new tab page built with M3E web comp
 
 ---
 
-## Systems &amp; Themes
+## Systems
 
 <details>
 <summary><strong>M3E Cursors</strong> — Material 3 Expressive cursor themes for desktop</summary>
@@ -293,28 +287,6 @@ Material 3 Expressive cursor themes in ten tonal palettes for **macOS** (via MaC
 
 <p align="center">
   <a href="https://github.com/XDanfr/M3E-Cursors"><strong>View on GitHub</strong></a>
-</p>
-
-</details>
-
-<details>
-<summary><strong>Better Lyrics M3E</strong> — Material 3 Expressive theme for Better Lyrics</summary>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/XDanfr/better-lyrics-m3e">
-    <img src="assets/banners/better-lyrics-m3e.svg" width="760" alt="Better Lyrics M3E banner" />
-  </a>
-</p>
-
-A Material 3 Expressive-inspired standalone CSS theme layer built on top of Better Lyrics' styling API. *(Early development.)*
-
-- Local M3 token foundation mapped cleanly to Better Lyrics variables
-- Focused on expressive colour, shape, motion, density, and lyric presentation
-
-<p align="center">
-  <a href="https://github.com/XDanfr/better-lyrics-m3e"><strong>View on GitHub</strong></a>
 </p>
 
 </details>
