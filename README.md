@@ -95,7 +95,7 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
 ## <img src="docs/readme/icons/h-screens.svg" width="36" height="36" align="absmiddle" alt="" /> Apps
 
 <details open>
-<summary><strong>Aperture</strong> — Material 3 Expressive media player for Android TV</summary>
+<summary><strong>Aperture</strong> — Material 3 Expressive multiplatform media player</summary>
 
 <br>
 
@@ -105,11 +105,13 @@ Axis is the shared home for a growing set of expressive, device-aware projects. 
   </a>
 </p>
 
-Aperture is a Material 3 media player designed around the living-room screen. It brings local movies and TV shows together in a focused, remote-friendly interface.
+Aperture is a Material 3 Expressive media player for Android TV, Windows, macOS and Linux, with an Android companion app. It brings local movies and TV shows together in a focused interface built for remotes, keyboards and mice.
 
-<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> TV-optimised navigation and large-screen layouts
+<img src="docs/readme/icons/b-layout.svg" width="22" height="22" align="absmiddle" alt="" /> Android TV, Windows, macOS and Linux layouts from one shared codebase
 
-<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Media3-powered playback
+<img src="docs/readme/icons/b-continue.svg" width="22" height="22" align="absmiddle" alt="" /> Media3 playback on Android TV and mpv on desktop
+
+<img src="docs/readme/icons/b-companion.svg" width="22" height="22" align="absmiddle" alt="" /> Aperture Companion phone app for browsing and remote control
 
 <img src="docs/readme/icons/b-search.svg" width="22" height="22" align="absmiddle" alt="" /> Local library scanning for movies and TV shows
 
